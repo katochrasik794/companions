@@ -1,0 +1,8 @@
+{
+  "name": "CompanionX",
+  "description": "A legally compliant Rent-A-Friend and Emotional Support platform offering premium companionship and mental wellness support.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
